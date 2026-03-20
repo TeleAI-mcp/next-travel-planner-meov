@@ -1,2 +1,3 @@
-# next-travel-planner-meov
-Automated issue comment bot repository
+# Next Travel Planner Meov
+
+Automated issue comment bot repository.
